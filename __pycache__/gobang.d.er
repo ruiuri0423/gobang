@@ -1,0 +1,46 @@
+##[pylyzer] failed d:\gobang\gobang.py 1737385811 4445
+.np = pyimport "__init__"
+.__init__ = pyimport "__init__"
+
+.rnd: Never
+
+.q: Never
+
+.___v_desugar_1: Never
+.Enum: Never
+.Gobang_Phase: ClassType
+.Gobang_Phase <: Never
+.Gobang_Phase.IN_GAME: {"IN GAME"}
+.Gobang_Phase.IN_PUT: {"IN PUT"}
+.Gobang_Phase.END_GAME: {"END GAME"}
+
+.Gobang_Player: ClassType
+.Gobang_Player <: Never
+.Gobang_Player.PLAYER1: {1}
+.Gobang_Player.PLAYER2: {2}
+
+.Gobang_Mode: ClassType
+.Gobang_Mode <: Never
+.Gobang_Mode.AUTO: {"AUTO"}
+.Gobang_Mode.MANUAL: {"MANUAL"}
+
+.Gobang: ClassType
+.Gobang.game_phase: Never
+.Gobang.dir_dict: Never
+.Gobang.game_mode: Never
+.Gobang.turn_player: Never
+.Gobang.win_serial: Never
+.Gobang.board: Never
+.Gobang.__call__: () -> Gobang.Gobang
+.Gobang.game_init: (self: Gobang.Gobang) -> NoneType
+.Gobang.put_stone: (self: Gobang.Gobang, x: Structural({.__lt__ = (self: Never, Obj) -> Bool; .__gt__ = (self: Never, Obj) -> Bool}) := Structural({.__lt__ = (self: Never, Obj) -> Bool; .__gt__ = (self: Never, Obj) -> Bool}), y: Obj := Obj) -> Never
+.Gobang.set_auto: (self: Gobang.Gobang) -> NoneType
+.Gobang.set_manual: (self: Gobang.Gobang) -> NoneType
+.Gobang.get_stone: |R: Type, Type_165916 <: Structural({.__lt__ = (self: Never, ?R) -> Bool; .__gt__ = (self: Never, ?R) -> Bool})|(self: Gobang.Gobang, x: Type_165916, y: Obj) -> Never
+.Gobang.get_mode: (self: Gobang.Gobang) -> Never
+.Gobang.get_board: (self: Gobang.Gobang) -> Never
+.Gobang.get_turn_player: (self: Gobang.Gobang) -> Never
+.Gobang.get_status: (self: Gobang.Gobang) -> Never
+.Gobang.get_win_serial: (self: Gobang.Gobang) -> Never
+.Gobang.win_check: |Type_165916 <: Structural({.__lt__ = (self: Never, ?R) -> Bool; .__gt__ = (self: Never, ?R) -> Bool}), R :> {0}|(self: Gobang.Gobang, x: Type_165916, y: Obj) -> Bool
+
